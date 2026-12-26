@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "pack_id": "rocko-gemini-dev-skills",
+  "pack_kind": "skill_pack",
+  "name": "Rocko Gemini Dev Skills",
+  "version": "1.0.0",
+  "description": "Multimodal media verification, strict structured tool calling, and grounded long-context retrieval workflows for Gemini development.",
+  "author": "aivrar",
+  "license": "MIT",
+  "recommended_apps": [],
+  "skills": [
+    {
+      "name": "long-context-caching-and-grounding",
+      "description": "Organize large documents and codebases for reliable Gemini grounding using bounded slices, stable prefixes, and exact citations.",
+      "file": "skills/long-context-caching-and-grounding.md",
+      "allowed_tools": []
+    },
+    {
+      "name": "multimodal-media-verification",
+      "description": "Verify images, audio, and video outputs systematically using targeted frame sampling, transcript alignment, and resolution scaling.",
+      "file": "skills/multimodal-media-verification.md",
+      "allowed_tools": []
+    },
+    {
+      "name": "structured-tool-calling-hygiene",
+      "description": "Design strict JSON tool schemas, validate arguments cleanly, keep responses bounded, and handle retries deterministically.",
+      "file": "skills/structured-tool-calling-hygiene.md",
+      "allowed_tools": []
+    }
+  ],
+  "seasoning_receipt": {
+    "mined_patterns": 0,
+    "curated_lessons": 5,
+    "knowledge_records": 0,
+    "distilled_skills": 3,
+    "redactions_applied": 0,
+    "built_at": "2026-12-26T00:00:00+00:00"
+  },
+  "source": {
+    "kind": "local",
+    "repo_slug": null,
+    "commit_sha": null,
+    "tag": "v1.0.0"
+  }
+}
