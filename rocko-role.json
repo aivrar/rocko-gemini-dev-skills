@@ -3,54 +3,78 @@
   "pack_id": "rocko-gemini-dev-skills",
   "pack_kind": "skill_pack",
   "name": "Rocko Gemini Dev Skills",
-  "version": "1.1.0",
-  "description": "Multimodal media verification, strict structured tool calling, and grounded long-context retrieval workflows for Gemini development.",
+  "version": "2.0.0",
+  "description": "Production Gemini application engineering covering long-context caching, multimodal verification, strict structured tool calling, thinking budgets, streaming retries, eval harnesses, and grounded research.",
   "author": "aivrar",
   "license": "MIT",
   "recommended_apps": [],
   "skills": [
     {
       "name": "long-context-caching-and-grounding",
-      "description": "Organize large documents and codebases for reliable Gemini grounding using bounded slices, stable prefixes, and exact citations.",
-      "file": "skills/long-context-caching-and-grounding.md",
+      "description": "Organize large documents and codebases for reliable Gemini context caching using stable prefixes, TTL hygiene, bounded slices, and exact citations.",
+      "file": "skills\u002flong-context-caching-and-grounding.md",
       "allowed_tools": []
     },
     {
       "name": "multimodal-media-verification",
-      "description": "Verify images, audio, and video outputs systematically using targeted frame sampling, transcript alignment, and resolution scaling.",
-      "file": "skills/multimodal-media-verification.md",
+      "description": "Verify images, audio, video, and PDF outputs systematically using resolution tiers, FPS sampling math, and transcript timestamp alignment.",
+      "file": "skills\u002fmultimodal-media-verification.md",
       "allowed_tools": []
     },
     {
       "name": "structured-tool-calling-hygiene",
-      "description": "Design strict JSON tool schemas, validate arguments cleanly, keep responses bounded, and handle retries deterministically.",
-      "file": "skills/structured-tool-calling-hygiene.md",
+      "description": "Design strict JSON tool schemas, validate arguments cleanly, coordinate parallel and sequential tool loops, and handle retries deterministically.",
+      "file": "skills\u002fstructured-tool-calling-hygiene.md",
       "allowed_tools": []
     },
     {
       "name": "gemini-deep-research-workflow",
-      "description": "Plan bounded research, track source evidence, reconcile conflicting claims, and deliver a cited synthesis.",
-      "file": "skills/gemini-deep-research-workflow.md",
+      "description": "Plan bounded multi-step research, maintain claim-level evidence ledgers, reconcile conflicting sources, and stop on explicit criteria.",
+      "file": "skills\u002fgemini-deep-research-workflow.md",
       "allowed_tools": []
     },
     {
       "name": "gemini-interactive-demo-craft",
-      "description": "Build focused interactive demonstrations with explicit state, bounded inputs, accessible controls, and verified outcomes.",
-      "file": "skills/gemini-interactive-demo-craft.md",
+      "description": "Build focused interactive Gemini demonstrations with explicit state contracts, bounded inputs, streaming resilience, and verified outcomes.",
+      "file": "skills\u002fgemini-interactive-demo-craft.md",
       "allowed_tools": []
     },
     {
       "name": "research-visuals-and-diagrams",
-      "description": "Translate research evidence into legible diagrams and charts with traceable data, honest scales, and accessible alternatives.",
-      "file": "skills/research-visuals-and-diagrams.md",
+      "description": "Translate verified research evidence into legible diagrams and charts with traceable numbers, honest scales, and accessible color palettes.",
+      "file": "skills\u002fresearch-visuals-and-diagrams.md",
+      "allowed_tools": []
+    },
+    {
+      "name": "gemini-thinking-and-reasoning-budgets",
+      "description": "Match thinking budgets to task difficulty, separate planning from tool execution, and guard latency and token ceilings cleanly.",
+      "file": "skills\u002fgemini-thinking-and-reasoning-budgets.md",
+      "allowed_tools": []
+    },
+    {
+      "name": "gemini-streaming-retries-and-rate-limits",
+      "description": "Handle SSE streaming chunks, partial structured output safety, exponential backoff with jitter, circuit breakers, and tier failover.",
+      "file": "skills\u002fgemini-streaming-retries-and-rate-limits.md",
+      "allowed_tools": []
+    },
+    {
+      "name": "gemini-eval-harnesses-and-prompt-regression",
+      "description": "Build golden evaluation datasets, deterministic schema and factuality graders, and prompt regression gates before shipping changes.",
+      "file": "skills\u002fgemini-eval-harnesses-and-prompt-regression.md",
+      "allowed_tools": []
+    },
+    {
+      "name": "gemini-grounding-search-and-code-execution",
+      "description": "Combine live web search grounding with sandboxed code execution while strictly separating observed receipts from model inference.",
+      "file": "skills\u002fgemini-grounding-search-and-code-execution.md",
       "allowed_tools": []
     }
   ],
   "seasoning_receipt": {
     "mined_patterns": 0,
-    "curated_lessons": 9,
+    "curated_lessons": 20,
     "knowledge_records": 0,
-    "distilled_skills": 6,
+    "distilled_skills": 10,
     "redactions_applied": 0,
     "built_at": "2026-12-26T00:00:00+00:00"
   },
@@ -58,6 +82,6 @@
     "kind": "local",
     "repo_slug": null,
     "commit_sha": null,
-    "tag": "v1.1.0"
+    "tag": "v2.0.0"
   }
 }
