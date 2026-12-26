@@ -3,7 +3,7 @@
   "pack_id": "rocko-gemini-dev-skills",
   "pack_kind": "skill_pack",
   "name": "Rocko Gemini Dev Skills",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Multimodal media verification, strict structured tool calling, and grounded long-context retrieval workflows for Gemini development.",
   "author": "aivrar",
   "license": "MIT",
@@ -26,13 +26,31 @@
       "description": "Design strict JSON tool schemas, validate arguments cleanly, keep responses bounded, and handle retries deterministically.",
       "file": "skills/structured-tool-calling-hygiene.md",
       "allowed_tools": []
+    },
+    {
+      "name": "gemini-deep-research-workflow",
+      "description": "Plan bounded research, track source evidence, reconcile conflicting claims, and deliver a cited synthesis.",
+      "file": "skills/gemini-deep-research-workflow.md",
+      "allowed_tools": []
+    },
+    {
+      "name": "gemini-interactive-demo-craft",
+      "description": "Build focused interactive demonstrations with explicit state, bounded inputs, accessible controls, and verified outcomes.",
+      "file": "skills/gemini-interactive-demo-craft.md",
+      "allowed_tools": []
+    },
+    {
+      "name": "research-visuals-and-diagrams",
+      "description": "Translate research evidence into legible diagrams and charts with traceable data, honest scales, and accessible alternatives.",
+      "file": "skills/research-visuals-and-diagrams.md",
+      "allowed_tools": []
     }
   ],
   "seasoning_receipt": {
     "mined_patterns": 0,
-    "curated_lessons": 5,
+    "curated_lessons": 9,
     "knowledge_records": 0,
-    "distilled_skills": 3,
+    "distilled_skills": 6,
     "redactions_applied": 0,
     "built_at": "2026-12-26T00:00:00+00:00"
   },
@@ -40,6 +58,6 @@
     "kind": "local",
     "repo_slug": null,
     "commit_sha": null,
-    "tag": "v1.0.0"
+    "tag": "v1.1.0"
   }
 }
