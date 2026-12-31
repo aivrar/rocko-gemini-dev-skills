@@ -1,5 +1,7 @@
 # Rocko Gemini Dev Skills
 
+![Rocko Gemini Dev Skills](https://agentrocko.com/assets/skills/rocko-gemini-dev-skills-hero.png)
+
 Version **2.0.0** · MIT · Author: **aivrar**
 
 Production Gemini application engineering covering long-context caching, multimodal verification, strict structured tool calling, thinking budgets, streaming retries, eval harnesses, and grounded research.
